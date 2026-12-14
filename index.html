@@ -1,285 +1,400 @@
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PotifólioEstherSena</title>
-    <link rel="stylesheet" href="style.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Esther Sena · Engenharia de Software</title>
+  <meta name="description" content="Portfólio de Esther Sena, estudante de Engenharia de Software na UnB. Sistemas embarcados, web e pesquisa aplicada.">
+  <meta property="og:title" content="Esther Sena · Engenharia de Software">
+  <meta property="og:description" content="Do firmware ao front-end: projetos em sistemas embarcados, web e pesquisa aplicada.">
+  <meta property="og:image" content="img/projetos/shelly-esp32.jpg">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2314161a'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='38' font-style='italic' fill='%23f4f1ea'>e</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
-    <header> 
-        <h1>Esther <span> Sena</span></h1>
-    <nav>
-        <ul class="navegacao-primaria">
-            <li><a href="#home">Home</a></li>
-            <li><a href="#about">About</a></li>
-            <li><a href="#resume">Resume</a></li>
-            <li><a href="#portfolio">Portfolio</a></li>
-            <li><a href="#pricing">Pricing</a></li>
-            <li><a href="#contact">Contact</a></li>
-        </ul>
-        <i class="fa-solid fa-bars"></i>
-    </nav>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
 
-    </header>
-    <section aria-label="seção currículo Esther" class="section-div"> 
-        <div>
-            <h2> Hi There! I'm</h2>
-            <h2 class="digitando"> Software Engener Student and Web Developer Junior</h2>
-            <p>I'm a software engineering student dedicated to constantly seeking improvement. As a Brazilian, I have a deep love for technology and I believe it has the power to exceed our expectations. I am excited to explore new opportunities and expand my knowledge in this ever-evolving field.</p>
-            <a href="#">Download CV</a>
+  <header class="topo">
+    <div class="container topo__inner">
+      <a href="#inicio" class="marca">Esther Sena</a>
+      <button class="menu-btn" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu">
+        <span></span><span></span>
+      </button>
+      <nav id="menu" class="menu" aria-label="Navegação principal">
+        <a href="#projetos">Projetos</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#trajetoria">Trajetória</a>
+        <a href="#contato" class="menu__cta">Contato</a>
+      </nav>
+    </div>
+  </header>
 
+  <main id="conteudo">
+
+    <!-- HERO -->
+    <section class="hero container" id="inicio">
+      <div class="hero__texto">
+        <p class="rotulo"><span class="ponto" aria-hidden="true"></span>Engenharia de Software · UnB · Brasília</p>
+        <h1>Do firmware<br>ao <em>front-end</em>.</h1>
+        <p class="hero__lead">
+          Sou a Esther, estudante de Engenharia de Software na Universidade de Brasília.
+          Já estagiei na Polícia Federal, ensinei desenvolvimento de jogos na rede pública e gosto de
+          projetos em que o software encosta no mundo real: um relé que liga uma lâmpada,
+          uma triagem que ajuda um médico, um plano de estudos que se ajusta à rotina de quem estuda.
+        </p>
+        <div class="hero__acoes">
+          <a href="#projetos" class="btn btn--cheio">Ver projetos <span aria-hidden="true">↓</span></a>
+          <a href="curriculo-esther-sena.pdf" class="btn btn--linha" download>Baixar currículo</a>
         </div>
-        <img src="img/imgEsther.png" alt="ilustrativa imagem de uma pessoa">
-
+      </div>
+      <figure class="hero__foto">
+        <img src="img/imgEsther.png" alt="Retrato em preto e branco de Esther Sena" width="421" height="593">
+        <figcaption>
+          <span>Atualmente</span>
+          Sistemas embarcados com ESP32 e FreeRTOS
+        </figcaption>
+      </figure>
     </section>
-</main>
-<section class="services">
-    <div class="sobre_titulo">
-        <h1>About Me</h1>
-        <p>Professional Profile - There is All About me</p>
-        <div aria-label="Seção apenas de ilustrações de botões">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-    </div>
-    <div class="my_services">
-        <ul aria-label="Navegação secundaria">
-            <li>
-                <i class="fa-sharp fa-solid fa-pen-to-square"></i>
-                <h3>Web Design</h3>
-                <p>In 100% of my projects I participated in the Web Design area.</p>
-            </li>
-            <li>
-                <i class="fa-solid fa-globe"></i>
-                <h3>Web Developer</h3>
-                <p>Front-end web developer and back-end developer are my areas of interest.</p>
-            </li>
-            <li>
-                <i class="fa-solid fa-camera"></i>
-                <h3>Marketing</h3>
-                <p>I have skill in the art of exploring, creating and delivering value to satisfy market needs.</p>
-            </li>
-            <li>
-                <i class="fa-solid fa-layer-group"></i>
-                <h3>Corrent Focus</h3>
-                <p>Optimization of website pages, seeking the best positioning in search engines.</p>
-            </li>
-            <li>
-                <i class="fa-solid fa-medal"></i>
-                <h3>Creative Design</h3>
-                <p>My projects are often praised for their design.</p>
-            </li>
-            <li>
-                <i class="fa-sharp fa-solid fa-palette"></i>
-                <h3>UX/UI</h3>
-                <p>I always look for people to be able to use the interface in an easy, efficient and pleasant way.</p>
-            </li>
-        </ul>
-    </div>
-</section>
-<section class="my_resume">
-    <div class="sobre_titulo">
-        <h1>My Resume</h1>
-        <p>Learn more about my professional experience.</p>
-        <div aria-label="Seção apenas de ilustrações de botões">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-    </div>
-    <div class="resume_gerenico">
-        <h2 class="experience"><i class="fa-solid fa-handshake"></i>EXPERIENCE</h2>
-        <div class="experience_content">
-            <div>
-                <span>2022-2023</span>
-                <h3>Marketing - EDRA</h3>
-                <p>I worked in the digital marketing area of the aerial robotics team.</p>
-            </div>
-            <div>
-                <span>2022-2023</span>
-                <h3>Air Propulsion - EDRA</h3>
-                <p>I worked in the air propulsion area of the aerial robotics team.</p>
-            </div>
-            <div>
-                <span>20**-20**</span>
-                <h3>******</h3>
-                <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim</p>
-            </div>
-            <ul>
-                <li><i class="fa-sharp fa-solid fa-circle"></i></li>
-                <li><i class="fa-sharp fa-solid fa-circle"></i></li>
-                <li><i class="fa-sharp fa-solid fa-circle"></i></li>
-            </ul>
-        </div>
-        <h2 class="education"><i class="fa-solid fa-book"></i>EDUCATION</h2>
-        <div class="education_content">
-            <div>
-                <span>2021 - at the moment</span>
-                <h3>Bachalor - University</h3>
-                <p>software engineering at the University of Brasilia.</p>
-            </div>
-            <div>
-                <span>2015 - 2020</span>
-                <h3>Inglish - CILC</h3>
-                <p>English at the Ceilândia Interscholastic Language Center</p>
-            </div>
-            <ul>
-                <li><i class="fa-sharp fa-solid fa-circle"></i></li>
-                <li><i class="fa-sharp fa-solid fa-circle"></i></li>
-            </ul>
-        </div>
-    </div>
-    <div class="cursos">
-        <div class="my_skill">
-            <h2><i class="fa-sharp fa-regular fa-star"></i>MY SKILL</h2>
-            <div class="skill_content">
-                <h3>HTML 5</h3>
-                <ul>
-                    <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                    <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                    <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                    <i class="fa-solid fa-star-half-stroke"></i>
-                    <li><i class="fa-regular fa-star-sharp-half-stroke"></i></li>
-                </ul>
-            </div>
-            <div class="skill_content">
-                <h3>CSS 3</h3>
-                <ul>
-                    <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                    <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                    <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                    <i class="fa-solid fa-star-half-stroke"></i>
-                    <li><i class="fa-regular fa-star-sharp-half-stroke"></i></li>
-                </ul>
-            </div>
-            <div class="skill_content">
-                <h3>REACT JS</h3>
-                <ul>
-                    <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                    <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                    <i class="fa-solid fa-star-half-stroke"></i>
-                    <li><i class="fa-regular fa-star-sharp-half-stroke"></i></li>
-                </ul>
-            </div>
-            <div class="skill_content">
-                <h3>JAVASCRIPT</h3>
-                <ul>
-                    <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                    <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                    <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                    <i class="fa-solid fa-star-half-stroke"></i>
-                    <li><i class="fa-regular fa-star-sharp-half-stroke"></i></li>
-                </ul>
-            </div>
-            <div class="skill_content">
-                <h3>JAVA</h3>
-                <ul>
-                    <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                    <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                    <i class="fa-solid fa-star-half-stroke"></i>
-                    <li><i class="fa-regular fa-star-sharp-half-stroke"></i></li>
-                </ul>
-            </div>
-            <div class="skill_content">
-                <h3>GIT</h3>
-                <ul>
-                    <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                    <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                    <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                    <li><i class="fa-sharp fa-solid fa-star"></i></li>
-                    <li><i class="fa-regular fa-star-sharp-half-stroke"></i></li>
-                </ul>
-            </div>
-        </div>
-        <div class="funfacts">
-            <h2><i class="fa-solid fa-heart"></i>FUN FACTS</h2>
-            <ul>
-                <li>
-                    <i class="fa-solid fa-mug-hot"></i>
-                    <span>0000</span>
-                    <p>Happy Clients</p>
-                </li>
-                <li>
-                    <i class="fa-solid fa-medal"></i>
-                    <span>0000</span>
-                    <p>Happy Clients</p>
-                </li>
-                <li>
-                    <i class="fa-solid fa-user"></i>
-                    <span>0000</span>
-                    <p>User Rattings</p>
-                </li>
-                <li>
-                    <i class="fa-solid fa-users"></i>
-                    <span>0000</span>
-                    <p>Awards Achieved</p>
-                </li>
-            </ul>
-        </div>
-    </div>
-</section>
-<section class="projects">
-    <div class="sobre_titulo">
-        <h1>My Projects</h1>
-        <p>learn more about my projects</p>
-        <div aria-label="Seção apenas de ilustrações de botões">
-            <span></span>
-            <span></span>
-            <span></span>
-        </div>
-    </div>
-    <div class="project_models">
-        <ul class="project_navegacao" aria-label="Navegação entre modelos expecificos de projetos">
-            <li class="all">All</li>
-            <li class="design">Design</li>
-            <li class="desktop">Desktop</li>
-            <li class="website">Websites</li>
-            <li class="teamwork">Team Work</li>
-        </ul>
-    </div>
-    <div class="projects_armazenamento">
-        <ul aria-label="Navegação de projetos e websites">
-            <li id="design"> <a href="https://github.com/esmsena/Curso-JavaScript">
-                <img src="img/cursoJavaScript.png" alt="cursojs"></a></li>
-            <li id="teamwork"><a href="https://github.com/esmsena/2023.1-HEART-hub-fga-inovacao">
-                <img src="img/heart.png" alt="Hearth"></a></li>
-            <li id="website"><a href="https://github.com/esmsena/MySite">
-                <img src="img/portifolio.png" alt="portifolio"></a></li>
-            <li id="teamwork"><a href="https://github.com/esmsena/ToDoList_JAVA_OO">
-                <img src="img/ToDoListJAVA.jpeg" alt="ToDoListJAVA"></a></li>
-            <li id="design"><a href="https://github.com/esmsena/Todolist-JavaScript">
-                <img src="img/ToDoListJavaScript.png" alt="ToDoListJavaScript"></a></li>
-            <li id="teamwork"><a href="https://github.com/esmsena/uniconnect-1.0">
-                <img src="img/uniconnect.png" alt="uniconnect"></a></li>
 
-        </ul>
-    </div>
-    <a href="#">Load More Portfólio</a>
-</section>
+    <!-- FAIXA DE ÁREAS -->
+    <section class="faixa" aria-label="Áreas de atuação">
+      <div class="faixa__trilho">
+        <span>Sistemas embarcados</span><i>✦</i>
+        <span>Desenvolvimento web</span><i>✦</i>
+        <span>Pesquisa em saúde digital</span><i>✦</i>
+        <span>Estruturas de dados</span><i>✦</i>
+        <span>Ensino de programação</span><i>✦</i>
+        <span>Dados e BI</span><i>✦</i>
+        <span aria-hidden="true">Sistemas embarcados</span><i aria-hidden="true">✦</i>
+        <span aria-hidden="true">Desenvolvimento web</span><i aria-hidden="true">✦</i>
+        <span aria-hidden="true">Pesquisa em saúde digital</span><i aria-hidden="true">✦</i>
+        <span aria-hidden="true">Estruturas de dados</span><i aria-hidden="true">✦</i>
+        <span aria-hidden="true">Ensino de programação</span><i aria-hidden="true">✦</i>
+        <span aria-hidden="true">Dados e BI</span><i aria-hidden="true">✦</i>
+      </div>
+    </section>
 
-<footer>
-    <div class="sobre_titulo">
-        <h1>Esther Sena</h1>
-        <p>Here, each pixel tells a unique story.</p>
-    </div>
-    <nav aria-label="navegação de links sociais">
-        <ul class="footer_sociais">
-            <li><i class="fa-brands fa-facebook-f"><a href="https://www.linkedin.com/in/esther-sena-martins-003b021b3/"></a></i>
+    <!-- PROJETOS EM DESTAQUE -->
+    <section class="secao container" id="projetos">
+      <header class="secao__cabeca">
+        <p class="rotulo">01 — Projetos</p>
+        <h2>Trabalhos em <em>destaque</em></h2>
+        <p class="secao__intro">Três projetos recentes, de áreas diferentes, que mostram bem como eu trabalho.</p>
+      </header>
+
+      <!-- Projeto 1: Shelly -->
+      <article class="caso revelar">
+        <div class="caso__midia caso__midia--duas">
+          <img src="img/projetos/shelly-esp32.jpg" alt="Protótipo montado em uma caixa de papelão: ESP32 na protoboard, módulo de relé, medidor PZEM-004T, display OLED e uma lâmpada acesa no topo" loading="lazy">
+          <img src="img/projetos/shelly-diagrama.png" alt="Diagrama de blocos do protótipo com a ESP32 no centro, entradas, saídas, Wi-Fi/MQTT e o lado da rede elétrica" loading="lazy">
+        </div>
+        <div class="caso__texto">
+          <p class="caso__meta"><span>Sistemas embarcados</span><span>2026</span><span>Equipe de 3</span></p>
+          <h3>Relé inteligente com ESP32</h3>
+          <p>
+            Reprodução de um relé inteligente comercial (o Shelly Plus 1PM) com uma ESP32 programada em
+            ESP-IDF. O protótipo liga e desliga uma lâmpada de verdade na rede elétrica, mede tensão,
+            corrente, potência e energia, e se desliga sozinho por sobretemperatura, falha de sensor ou sobrepotência.
+          </p>
+          <ul class="caso__pontos">
+            <li>7 tarefas FreeRTOS com prioridades, filas e uma única tarefa autorizada a acionar o relé</li>
+            <li>Proteção de sobrepotência por tempo inverso (I²t) e de temperatura com histerese</li>
+            <li>Telemetria e comandos remotos pelo ThingsBoard via MQTT; Wi-Fi configurado pelo celular</li>
+            <li>Fiz os diagramas de blocos e de ligações que documentam o projeto</li>
+          </ul>
+          <ul class="tags">
+            <li>C</li><li>ESP-IDF</li><li>FreeRTOS</li><li>MQTT</li><li>Modbus-RTU</li><li>ThingsBoard</li>
+          </ul>
+          <div class="caso__links">
+            <a href="https://wokwi.com/projects/479595792001097729" target="_blank" rel="noopener">Simulação no Wokwi <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Projeto 2: DermAlert -->
+      <article class="caso caso--invertido revelar">
+        <div class="caso__midia caso__midia--janela">
+          <div class="janela" aria-hidden="true"><span></span><span></span><span></span><b>dermalert.ai</b></div>
+          <img src="img/projetos/dermalert.png" alt="Página inicial do DermAlert: Triagem dermatológica inteligente, simples e segura" loading="lazy">
+        </div>
+        <div class="caso__texto">
+          <p class="caso__meta"><span>Saúde digital</span><span>Gerência de Configuração</span><span>Em grupo</span></p>
+          <h3>DermAlert</h3>
+          <p>
+            Plataforma de triagem dermatológica que ajuda a identificar possíveis casos de câncer de pele
+            a partir de fotos de pintas e manchas. Contribuí em grupo, na disciplina de Gerência de
+            Configuração de Software, em parceria com a pesquisa do projeto.
+          </p>
+          <ul class="caso__pontos">
+            <li>Implementamos bibliotecas de análise de imagem para apontar lesões suspeitas</li>
+            <li>Avaliação automática da qualidade das fotos clínicas (BRISQUE/NIQE) antes da análise</li>
+            <li>Modelamos o banco de dados de pacientes, anamneses e registros de lesões</li>
+            <li>Criamos o fluxo guiado, passo a passo, que conduz o atendimento com o usuário</li>
+          </ul>
+          <ul class="tags">
+            <li>Python</li><li>Visão computacional</li><li>Banco de dados</li><li>GCS</li><li>Saúde digital</li>
+          </ul>
+          <div class="caso__links">
+            <a href="https://www.dermalert.ai/land/dist/" target="_blank" rel="noopener">Ver o site <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/esmsena/imquality-BRISQUE" target="_blank" rel="noopener">Código da análise de imagem <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Projeto 3: Smart Study -->
+      <article class="caso revelar">
+        <div class="caso__midia caso__midia--janela">
+          <div class="janela" aria-hidden="true"><span></span><span></span><span></span><b>smart-study.app</b></div>
+          <img src="img/projetos/smart-study.png" alt="Tela Hoje do Smart Study: plano do dia com 3 matérias, 4h de estudo e 30 questões, divisão entre estudo e questões, gráfico da semana e contagem de dias até a prova" loading="lazy">
+        </div>
+        <div class="caso__texto">
+          <p class="caso__meta"><span>Web · Produto</span><span>2026</span><span>Em desenvolvimento</span></p>
+          <h3>Smart Study</h3>
+          <p>
+            Aplicativo de planejamento adaptativo de estudos. Ele responde todo dia à pergunta
+            <em>“o que eu estudo hoje, por quanto tempo e de que jeito?”</em>, considerando o tempo disponível
+            e o desempenho anterior, e recalcula o cronograma quando uma tarefa fica para trás.
+          </p>
+          <ul class="caso__pontos">
+            <li>Baseado em repetição espaçada, recuperação ativa e prática intercalada</li>
+            <li>Estima quanto cada conteúdo exige e quanto dele cabe no dia</li>
+            <li>Visão da semana, desempenho, histórico e contagem regressiva até a prova</li>
+            <li>Pensado para concurseiros, universitários e quem precisa conciliar várias matérias</li>
+          </ul>
+          <ul class="tags">
+            <li>TypeScript</li><li>PostgreSQL</li><li>CSS</li><li>Vercel</li>
+          </ul>
+          <div class="caso__links">
+            <a href="https://conograma-espa-ado-tau.vercel.app" target="_blank" rel="noopener">Abrir o app <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+    </section>
+
+    <!-- MAIS PROJETOS -->
+    <section class="secao secao--escura" id="mais">
+      <div class="container">
+        <header class="secao__cabeca">
+          <p class="rotulo">02 — Mais projetos</p>
+          <h2>Outros projetos que já <em>construí</em></h2>
+        </header>
+
+        <div class="grade">
+          <a class="cartao revelar" href="https://github.com/esmsena/IDJ-2026" target="_blank" rel="noopener">
+            <div class="cartao__topo"><span class="cartao__num">01</span><span class="cartao__seta" aria-hidden="true">↗</span></div>
+            <h3>Jogo 2D em C++</h3>
+            <p>Motor de jogo construído do zero com SDL2: câmera, parallax, colisões, IA de inimigos em ondas e máquina de estados de jogo.</p>
+            <ul class="tags tags--claras"><li>C++17</li><li>SDL2</li><li>Make</li></ul>
+          </a>
+
+          <article class="cartao revelar">
+            <div class="cartao__topo"><span class="cartao__num">02</span><span>2026</span></div>
+            <h3>Controle de grupo de elevadores</h3>
+            <p>Sistema de controle de elevadores em Raspberry Pi, separando o módulo de GPIO da lógica de controle, com comunicação UART/Modbus e I²C.</p>
+            <ul class="tags tags--claras"><li>Python</li><li>Raspberry Pi</li><li>Modbus</li><li>I²C</li></ul>
+          </article>
+
+          <a class="cartao revelar" href="https://github.com/esmsena/eda2-pln-recomendacao-textos" target="_blank" rel="noopener">
+            <div class="cartao__topo"><span class="cartao__num">03</span><span class="cartao__seta" aria-hidden="true">↗</span></div>
+            <h3>Recomendação de textos com grafos</h3>
+            <p>Grafo bipartido usuário–texto, TF-IDF e similaridade de cosseno, em equipe de cinco. Fiz o top-K com min-heap, o <em>cold start</em> e a integração final.</p>
+            <ul class="tags tags--claras"><li>Python</li><li>Grafos</li><li>PLN</li><li>Testes</li></ul>
+          </a>
+
+          <article class="cartao revelar">
+            <div class="cartao__topo"><span class="cartao__num">04</span><span>Redes</span></div>
+            <h3>Rede Mini-IPTV multicast</h3>
+            <p>Topologia de streaming de vídeo multicast entre cinco máquinas Linux, com enlaces PPP e roteamento configurados à mão.</p>
+            <ul class="tags tags--claras"><li>Linux</li><li>Multicast</li><li>PPP</li><li>Roteamento</li></ul>
+          </article>
+
+          <a class="cartao revelar" href="https://fga-eps-mds.github.io/2023.1-HEART-hub-fga-inovacao/" target="_blank" rel="noopener">
+            <div class="cartao__topo"><span class="cartao__num">05</span><span class="cartao__seta" aria-hidden="true">↗</span></div>
+            <h3>Heart HUB</h3>
+            <p>Hub de inovação da FGA/UnB que reúne projetos, empresas juniores, equipes de competição e editais. Coleta de dados automatizada e testes.</p>
+            <ul class="tags tags--claras"><li>React</li><li>Selenium</li><li>BeautifulSoup</li><li>Pytest</li></ul>
+          </a>
+
+          <a class="cartao revelar" href="https://github.com/esmsena/uniconnect-1.0" target="_blank" rel="noopener">
+            <div class="cartao__topo"><span class="cartao__num">06</span><span class="cartao__seta" aria-hidden="true">↗</span></div>
+            <h3>Uniconnect</h3>
+            <p>Rede social para estudantes da UnB, com salas de chat por área de interesse em tempo real e autenticação de usuários.</p>
+            <ul class="tags tags--claras"><li>Node.js</li><li>Express</li><li>MySQL</li><li>Socket.IO</li></ul>
+          </a>
+
+          <a class="cartao revelar" href="https://github.com/esmsena/2025.2-T01-G2_CorreioDigital_Entrega_04" target="_blank" rel="noopener">
+            <div class="cartao__topo"><span class="cartao__num">07</span><span class="cartao__seta" aria-hidden="true">↗</span></div>
+            <h3>Correio Digital</h3>
+            <p>Arquitetura e desenho de software em grupo: DAS, arquitetura e reutilização de software, com documentação publicada em Docsify.</p>
+            <ul class="tags tags--claras"><li>Arquitetura</li><li>Reutilização</li><li>Docsify</li></ul>
+          </a>
+
+          <a class="cartao revelar" href="https://requisitos-de-software.github.io/2023.2-e-Titulo/" target="_blank" rel="noopener">
+            <div class="cartao__topo"><span class="cartao__num">08</span><span class="cartao__seta" aria-hidden="true">↗</span></div>
+            <h3>Requisitos do e-Título</h3>
+            <p>Engenharia de requisitos aplicada ao app do título eleitoral digital: elicitação, modelagem e verificação, em equipe de seis.</p>
+            <ul class="tags tags--claras"><li>Requisitos</li><li>Documentação</li></ul>
+          </a>
+
+          <a class="cartao revelar" href="https://github.com/esmsena/ToDoList_JAVA_OO" target="_blank" rel="noopener">
+            <div class="cartao__topo"><span class="cartao__num">09</span><span class="cartao__seta" aria-hidden="true">↗</span></div>
+            <h3>To Do List em Java</h3>
+            <p>Aplicação desktop de listas e tarefas feita em dupla, com orientação a objetos e operações completas de criar, ler, editar e excluir.</p>
+            <ul class="tags tags--claras"><li>Java</li><li>POO</li><li>Eclipse</li></ul>
+          </a>
+        </div>
+
+        <a class="link-todos" href="https://github.com/esmsena?tab=repositories" target="_blank" rel="noopener">
+          Ver todos os repositórios no GitHub <span aria-hidden="true">→</span>
+        </a>
+      </div>
+    </section>
+
+    <!-- SOBRE -->
+    <section class="secao container sobre" id="sobre">
+      <header class="secao__cabeca">
+        <p class="rotulo">03 — Sobre</p>
+        <h2>Um pouco <em>sobre mim</em></h2>
+      </header>
+      <div class="sobre__grade">
+        <div class="sobre__texto revelar">
+          <p class="destaque">
+            Comecei pelo design e pela web, e fui descendo camadas até chegar no hardware.
+          </p>
+          <p>
+            Na UnB passei por requisitos, arquitetura, estruturas de dados, redes, desenvolvimento de jogos e
+            sistemas embarcados. Na Polícia Federal criei sites internos e dashboards de dados, e no
+            projeto Gamifica ensinei lógica de programação e Unity para turmas da rede pública.
+          </p>
+          <p>
+            Nas equipes, costumo ficar com a parte que junta tudo: a documentação, os diagramas, a comunicação
+            e a interface que outra pessoa vai usar. Hoje me interessam principalmente sistemas embarcados e IoT,
+            aplicações web com propósito claro e tecnologia aplicada à saúde.
+          </p>
+        </div>
+
+        <div class="habilidades revelar">
+          <div class="habilidade">
+            <h3>Linguagens</h3>
+            <p>Python · C · C++ · C# · JavaScript · TypeScript · Java</p>
+          </div>
+          <div class="habilidade">
+            <h3>Embarcados</h3>
+            <p>ESP32 · Raspberry Pi · ESP-IDF · FreeRTOS · MQTT · UART/Modbus · I²C · Linux</p>
+          </div>
+          <div class="habilidade">
+            <h3>Web</h3>
+            <p>React · Node.js · Express · HTML · CSS</p>
+          </div>
+          <div class="habilidade">
+            <h3>Dados e BI</h3>
+            <p>SQL · MySQL · PostgreSQL · Power BI · Qlik Sense · Excel</p>
+          </div>
+          <div class="habilidade">
+            <h3>Ferramentas</h3>
+            <p>Git · GitHub · GitLab · Figma · Pytest · Selenium · Unity</p>
+          </div>
+          <div class="habilidade">
+            <h3>Idiomas</h3>
+            <p>Português (nativo) · Inglês (intermediário)</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- TRAJETÓRIA -->
+    <section class="secao container" id="trajetoria">
+      <header class="secao__cabeca">
+        <p class="rotulo">04 — Trajetória</p>
+        <h2>Formação e <em>experiência</em></h2>
+      </header>
+
+      <ol class="linha">
+        <li class="revelar">
+          <span class="linha__data">fev — nov 2026</span>
+          <div>
+            <h3>Analista de TI e instrutora de jogos</h3>
+            <p class="linha__onde">IBRES · Projeto Gamifica (Tecnologia em Jogo)</p>
+            <p>Dei aulas de lógica de programação, C# e Unity 2D para 8 turmas do 8º ano da rede pública em Ceilândia, orientando os alunos na criação de protótipos jogáveis. Também preparei planos de aula, materiais e o acompanhamento das turmas.</p>
+          </div>
         </li>
-            <li><i class="fa-brands fa-twitter"><a href="#"></a></i></li>
-            <li><i class="fa-brands fa-linkedin-in"><a href="https://www.linkedin.com/in/esther-sena-martins-003b021b3/"></a></i></li>
-            <li><i class="fa-brands fa-instagram"><a href="#"></a></i></li>
-            <li><i class="fa-brands fa-github-alt"><a href="https://github.com/esmsena"></a></i></li>
-        </ul>
-    </nav>
-    <p class="footer_comercial">Todos os direitos reservados Esther Sena &copy; - 2023</p>
-</footer>
-<script src="script.js"></script>
-</body>
+        <li class="revelar">
+          <span class="linha__data">2025</span>
+          <div>
+            <h3>Estagiária de desenvolvimento e tecnologia</h3>
+            <p class="linha__onde">Polícia Federal</p>
+            <p>Desenvolvi sites internos e documentações técnicas, criei dashboards em Power BI e Qlik Sense com consultas SQL para apoiar rotinas internas e dei suporte a equipamentos de TI.</p>
+          </div>
+        </li>
+        <li class="revelar">
+          <span class="linha__data">2021 — 2028</span>
+          <div>
+            <h3>Bacharelado em Engenharia de Software</h3>
+            <p class="linha__onde">Universidade de Brasília · UnB/FCTE · 75% concluído</p>
+            <p>Projetos em sistemas embarcados, redes, desenvolvimento de jogos, estruturas de dados, gerência de configuração, requisitos e arquitetura de software.</p>
+          </div>
+        </li>
+        <li class="revelar">
+          <span class="linha__data">mar 2022 — jul 2023</span>
+          <div>
+            <h3>EDRA · Equipe de Robótica Aérea</h3>
+            <p class="linha__onde">Líder de marketing · Aeropropulsão</p>
+            <p>Liderei o marketing da equipe de competição, cuidando da comunicação e das redes, e integrei a área de aeropropulsão do drone.</p>
+          </div>
+        </li>
+        <li class="revelar">
+          <span class="linha__data">jul 2022 — jul 2023</span>
+          <div>
+            <h3>Program'art</h3>
+            <p class="linha__onde">Projeto voluntário · Responsável comercial e palestrante</p>
+            <p>Ações de ensino de programação para crianças e adolescentes de escolas públicas.</p>
+          </div>
+        </li>
+      </ol>
+    </section>
 
+    <!-- CONTATO -->
+    <section class="contato" id="contato">
+      <div class="container">
+        <p class="rotulo">05 — Contato</p>
+        <h2>Vamos <em>conversar?</em></h2>
+        <p class="contato__texto">Estou aberta a estágios, projetos e pesquisas, principalmente em sistemas embarcados, web, dados e saúde digital.</p>
+        <a class="contato__email" href="mailto:esthersena.esm@gmail.com">esthersena.esm@gmail.com <span aria-hidden="true">↗</span></a>
+        <ul class="sociais">
+          <li>
+            <a href="curriculo-esther-sena.pdf" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a1 1 0 0 1 1 1v9.59l3.3-3.3a1 1 0 1 1 1.4 1.42l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.42l3.3 3.3V4a1 1 0 0 1 1-1zM5 19h14a1 1 0 1 1 0 2H5a1 1 0 1 1 0-2z"/></svg>
+              Currículo (PDF)
+            </a>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/esther-sena-martins-003b021b3/" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9.75h4V21H3zM9.5 9.75h3.8v1.6h.06c.53-1 1.83-2.05 3.77-2.05 4.03 0 4.77 2.6 4.77 6V21h-4v-5c0-1.2-.02-2.73-1.66-2.73-1.67 0-1.92 1.3-1.92 2.64V21h-4z"/></svg>
+              LinkedIn
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/esmsena" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+              GitHub
+            </a>
+          </li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="rodape">
+    <div class="container rodape__inner">
+      <span>© <span id="ano">2026</span> Esther Sena</span>
+      <a href="#inicio">Voltar ao topo ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
 </html>

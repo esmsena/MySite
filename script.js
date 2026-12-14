@@ -1,168 +1,61 @@
+document.documentElement.classList.add('js');
 
-function escrevendoLetra(){
-    function ativaLetra(elemento){
-        const arrTexto = elemento.innerHTML.split('');
-        elemento.innerHTML  = '';
-        arrTexto.forEach((letra, i)=>{
-            setTimeout(()=>{
-                elemento.innerHTML += letra; 
-            }, 75 * i);
-        });
-    }
+// Menu mobile
+const botaoMenu = document.querySelector('.menu-btn');
+const menu = document.getElementById('menu');
 
-    const titulo = document.querySelector('.digitando');
-    ativaLetra(titulo);
-} 
-
-function ativacaoMenu(){
-    const ativaMenu = document.querySelector('.fa-bars');
-    const navMenu = document.querySelector('header .navegacao-primaria')
-
-
-    ativaMenu.addEventListener('click', ()=>{
-        ativaMenu.classList.toggle('fa-x')
-        navMenu.classList.toggle('ativado')
-    })
+function fecharMenu() {
+  menu.classList.remove('aberto');
+  botaoMenu.setAttribute('aria-expanded', 'false');
+  botaoMenu.setAttribute('aria-label', 'Abrir menu');
 }
 
-ativacaoMenu()
-
-function sobreMim(){
-    const experiencia = document.querySelectorAll('.experience_content div');
-    const botao = document.querySelectorAll('.experience_content ul li')
-    const education = document.querySelectorAll('.education_content div');
-    const botaoEducation = document.querySelectorAll('.education_content ul li')
-
-
-    experiencia[0].classList.add('ativo')
-    botao[0].classList.add('ativo')
-    education[0].classList.add('ativo')
-    botaoEducation[0].classList.add('ativo')
-
-    function slideShow(index){
-        experiencia.forEach((divisao)=>{
-            divisao.classList.remove('ativo');
-        });
-        botao.forEach((item)=>{
-            item.classList.remove('ativo')
-        });
-        experiencia[index].classList.add('ativo')
-        botao[index].classList.add('ativo')
-    }
-
-    function slideShow2(index){
-        education.forEach((divisao)=>{
-            divisao.classList.remove('ativo');
-        });
-        botaoEducation.forEach((item)=>{
-            item.classList.remove('ativo')
-        });
-        education[index].classList.add('ativo')
-        botaoEducation[index].classList.add('ativo')
-    }
-
-
-    botao.forEach((event,index)=>{
-        event.addEventListener('click', ()=>{
-            slideShow(index)
-        });
-    });
-
-    botaoEducation.forEach((div, index)=>{
-        div.addEventListener('click', ()=>{
-            slideShow2(index)
-        })
-    })
-}
-sobreMim();
-
-
-
-
-const listaALL = document.querySelectorAll('.projects_armazenamento ul li');
-const buttonGeral = document.querySelectorAll('.project_navegacao li');
-const buttonALL = document.querySelector('.project_models .all');
-
-listaALL.forEach((item)=>{
-    item.classList.add('ativo');
-})
-
-function removeClick(index){
-    buttonGeral.forEach((item)=>{
-        item.classList.remove('ativo');
-    })
-    buttonGeral[index].classList.add('ativo')
-}
-
-buttonGeral.forEach((event,index)=>{
-    event.addEventListener('click', ()=>{
-        removeClick(index)
-    })
-})
-
-function showLista(lista, buttom = "all"){
-    lista.forEach((item)=>{
-        item.classList.remove('ativo');
-    });
-
-    if(buttom == 'design'){
-        lista[0].classList.add('ativo')
-        
-    }
-    if(buttom == 'desktop'){
-        lista[3].classList.add('ativo');
-    }
-
-    if(buttom == 'website'){
-        lista[1].classList.add('ativo');
-        lista[2].classList.add('ativo');
-        lista[4].classList.add('ativo');
-        lista[5].classList.add('ativo');
-        
-        
-    }
-
-    if(buttom == 'teamwork'){
-        lista[1].classList.add('ativo');
-        lista[3].classList.add('ativo');
-        lista[5].classList.add('ativo');
-    }
-
-    if(buttom == 'all'){
-        lista[0].classList.add('ativo');
-        lista[1].classList.add('ativo');
-        lista[2].classList.add('ativo');
-        lista[3].classList.add('ativo');
-        lista[4].classList.add('ativo');
-        lista[5].classList.add('ativo');
-        lista[6].classList.add('ativo');
-        lista[7].classList.add('ativo');
-    }
-}
-
-buttonGeral.forEach((item)=>{
-    item.addEventListener('click', (e)=>{
-        let currentButton = e.target;
-        if(currentButton.classList.contains('all')){
-            showLista(listaALL);
-        } if(currentButton.classList.contains('design')){
-            showLista(listaALL, "design")
-        }
-
-        if(currentButton.classList.contains('desktop')){
-            showLista(listaALL, "desktop")
-        }
-
-        if(currentButton.classList.contains('website')){
-            showLista(listaALL, "website")
-        }
-
-        if(currentButton.classList.contains('teamwork')){
-            showLista(listaALL, "teamwork")
-        }
-
-        if(currentButton.classList.contains('all')){
-            showLista(listaALL, "all")
-        }
-    });
+botaoMenu.addEventListener('click', () => {
+  const aberto = menu.classList.toggle('aberto');
+  botaoMenu.setAttribute('aria-expanded', String(aberto));
+  botaoMenu.setAttribute('aria-label', aberto ? 'Fechar menu' : 'Abrir menu');
 });
+menu.querySelectorAll('a').forEach((link) => link.addEventListener('click', fecharMenu));
+document.addEventListener('keydown', (e) => { if (e.key === 'Escape') fecharMenu(); });
+
+// Borda do topo ao rolar
+const topo = document.querySelector('.topo');
+const marcarRolagem = () => topo.classList.toggle('rolou', window.scrollY > 8);
+window.addEventListener('scroll', marcarRolagem, { passive: true });
+marcarRolagem();
+
+// Animação de entrada
+const revelaveis = document.querySelectorAll('.revelar');
+if ('IntersectionObserver' in window) {
+  const obs = new IntersectionObserver((entradas) => {
+    entradas.forEach((entrada) => {
+      if (entrada.isIntersecting) {
+        entrada.target.classList.add('visivel');
+        obs.unobserve(entrada.target);
+      }
+    });
+  }, { threshold: 0.12 });
+  revelaveis.forEach((el) => obs.observe(el));
+} else {
+  revelaveis.forEach((el) => el.classList.add('visivel'));
+}
+
+// Link ativo no menu
+const linksMenu = [...menu.querySelectorAll('a[href^="#"]')];
+const secoes = linksMenu
+  .map((link) => document.querySelector(link.getAttribute('href')))
+  .filter(Boolean);
+
+const obsSecoes = new IntersectionObserver((entradas) => {
+  entradas.forEach((entrada) => {
+    if (entrada.isIntersecting) {
+      linksMenu.forEach((link) =>
+        link.classList.toggle('ativo', link.getAttribute('href') === '#' + entrada.target.id)
+      );
+    }
+  });
+}, { rootMargin: '-45% 0px -50% 0px' });
+secoes.forEach((s) => obsSecoes.observe(s));
+
+// Ano no rodapé
+document.getElementById('ano').textContent = new Date().getFullYear();
