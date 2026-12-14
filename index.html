@@ -4,10 +4,10 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Esther Sena · Engenharia de Software</title>
-  <meta name="description" content="Portfólio de Esther Sena, estudante de Engenharia de Software na UnB. Sistemas embarcados, web e pesquisa aplicada.">
+  <meta name="description" content="Portfólio de Esther Sena, estudante de Engenharia de Software na UnB. Desenvolvimento full stack, IA aplicada, dados e infraestrutura.">
   <meta property="og:title" content="Esther Sena · Engenharia de Software">
-  <meta property="og:description" content="Do firmware ao front-end: projetos em sistemas embarcados, web e pesquisa aplicada.">
-  <meta property="og:image" content="img/projetos/shelly-esp32.jpg">
+  <meta property="og:description" content="Software de ponta a ponta: projetos full stack, IA aplicada, dados e infraestrutura.">
+  <meta property="og:image" content="img/projetos/smart-study.png">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%2314161a'/><text x='50%25' y='56%25' text-anchor='middle' dominant-baseline='middle' font-family='Georgia,serif' font-size='38' font-style='italic' fill='%23f4f1ea'>e</text></svg>">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -39,12 +39,12 @@
     <section class="hero container" id="inicio">
       <div class="hero__texto">
         <p class="rotulo"><span class="ponto" aria-hidden="true"></span>Engenharia de Software · UnB · Brasília</p>
-        <h1>Do firmware<br>ao <em>front-end</em>.</h1>
+        <h1>Software<br>de ponta<br><em>a ponta.</em></h1>
         <p class="hero__lead">
           Sou a Esther, estudante de Engenharia de Software na Universidade de Brasília.
-          Já estagiei na Polícia Federal, ensinei desenvolvimento de jogos na rede pública e gosto de
-          projetos em que o software encosta no mundo real: um relé que liga uma lâmpada,
-          uma triagem que ajuda um médico, um plano de estudos que se ajusta à rotina de quem estuda.
+          Desenvolvo aplicações completas, do banco de dados à interface, e uso IA no dia a dia para
+          construir mais rápido e com mais qualidade. Já estagiei na Polícia Federal com sites e dashboards
+          de dados e ensinei programação na rede pública.
         </p>
         <div class="hero__acoes">
           <a href="#projetos" class="btn btn--cheio">Ver projetos <span aria-hidden="true">↓</span></a>
@@ -55,7 +55,7 @@
         <img src="img/imgEsther.png" alt="Retrato em preto e branco de Esther Sena" width="421" height="593">
         <figcaption>
           <span>Atualmente</span>
-          Sistemas embarcados com ESP32 e FreeRTOS
+          Construindo o Smart Study com Next.js e PostgreSQL
         </figcaption>
       </figure>
     </section>
@@ -63,18 +63,18 @@
     <!-- FAIXA DE ÁREAS -->
     <section class="faixa" aria-label="Áreas de atuação">
       <div class="faixa__trilho">
-        <span>Sistemas embarcados</span><i>✦</i>
-        <span>Desenvolvimento web</span><i>✦</i>
-        <span>Pesquisa em saúde digital</span><i>✦</i>
-        <span>Estruturas de dados</span><i>✦</i>
-        <span>Ensino de programação</span><i>✦</i>
-        <span>Dados e BI</span><i>✦</i>
-        <span aria-hidden="true">Sistemas embarcados</span><i aria-hidden="true">✦</i>
-        <span aria-hidden="true">Desenvolvimento web</span><i aria-hidden="true">✦</i>
-        <span aria-hidden="true">Pesquisa em saúde digital</span><i aria-hidden="true">✦</i>
-        <span aria-hidden="true">Estruturas de dados</span><i aria-hidden="true">✦</i>
-        <span aria-hidden="true">Ensino de programação</span><i aria-hidden="true">✦</i>
+        <span>Desenvolvimento full stack</span><i aria-hidden="true">✦</i>
+        <span>IA aplicada</span><i aria-hidden="true">✦</i>
+        <span>Engenharia de prompt</span><i aria-hidden="true">✦</i>
+        <span>Dados e BI</span><i aria-hidden="true">✦</i>
+        <span>Infraestrutura e redes</span><i aria-hidden="true">✦</i>
+        <span>Sistemas embarcados</span><i aria-hidden="true">✦</i>
+        <span aria-hidden="true">Desenvolvimento full stack</span><i aria-hidden="true">✦</i>
+        <span aria-hidden="true">IA aplicada</span><i aria-hidden="true">✦</i>
+        <span aria-hidden="true">Engenharia de prompt</span><i aria-hidden="true">✦</i>
         <span aria-hidden="true">Dados e BI</span><i aria-hidden="true">✦</i>
+        <span aria-hidden="true">Infraestrutura e redes</span><i aria-hidden="true">✦</i>
+        <span aria-hidden="true">Sistemas embarcados</span><i aria-hidden="true">✦</i>
       </div>
     </section>
 
@@ -83,17 +83,76 @@
       <header class="secao__cabeca">
         <p class="rotulo">01 — Projetos</p>
         <h2>Trabalhos em <em>destaque</em></h2>
-        <p class="secao__intro">Três projetos recentes, de áreas diferentes, que mostram bem como eu trabalho.</p>
+        <p class="secao__intro">Três projetos recentes: um produto full stack, IA aplicada à saúde e um sistema com hardware de verdade.</p>
       </header>
 
-      <!-- Projeto 1: Shelly -->
+      <!-- Projeto 1: Smart Study -->
+      <article class="caso revelar">
+        <div class="caso__midia caso__midia--janela">
+          <div class="janela" aria-hidden="true"><span></span><span></span><span></span><b>smart-study.app</b></div>
+          <img src="img/projetos/smart-study.png" alt="Tela Hoje do Smart Study: plano do dia com 3 matérias, 4h de estudo e 30 questões, divisão entre estudo e questões, gráfico da semana e contagem de dias até a prova" loading="lazy">
+        </div>
+        <div class="caso__texto">
+          <p class="caso__meta"><span>Full stack</span><span>2026</span><span>Projeto autoral</span></p>
+          <h3>Smart Study</h3>
+          <p>
+            Aplicativo de planejamento adaptativo de estudos. Ele responde todo dia à pergunta
+            <em>“o que eu estudo hoje, por quanto tempo e de que jeito?”</em>, considerando o tempo disponível
+            e o desempenho anterior, e recalcula o cronograma quando uma tarefa fica para trás.
+          </p>
+          <ul class="caso__pontos">
+            <li>Aplicação full stack com Next.js e React, banco PostgreSQL modelado com Prisma e migrações versionadas</li>
+            <li>Autenticação de usuários, validação de dados com Zod e testes unitários e de ponta a ponta</li>
+            <li>Baseado em repetição espaçada, recuperação ativa e prática intercalada</li>
+            <li>Visão da semana, desempenho, histórico e contagem regressiva até a prova</li>
+          </ul>
+          <ul class="tags">
+            <li>TypeScript</li><li>Next.js</li><li>React</li><li>PostgreSQL</li><li>Prisma</li><li>Vitest</li><li>Playwright</li><li>Vercel</li>
+          </ul>
+          <div class="caso__links">
+            <a href="https://conograma-espa-ado-tau.vercel.app" target="_blank" rel="noopener">Abrir o app <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Projeto 2: DermAlert -->
+      <article class="caso caso--invertido revelar">
+        <div class="caso__midia caso__midia--janela">
+          <div class="janela" aria-hidden="true"><span></span><span></span><span></span><b>dermalert.ai</b></div>
+          <img src="img/projetos/dermalert.png" alt="Página inicial do DermAlert: Triagem dermatológica inteligente, simples e segura" loading="lazy">
+        </div>
+        <div class="caso__texto">
+          <p class="caso__meta"><span>IA aplicada · Saúde</span><span>Gerência de Configuração</span><span>Em grupo</span></p>
+          <h3>DermAlert</h3>
+          <p>
+            Plataforma de triagem dermatológica que ajuda a identificar possíveis casos de câncer de pele
+            a partir de fotos de pintas e manchas. Contribuí em grupo, na disciplina de Gerência de
+            Configuração de Software, em parceria com a pesquisa do projeto.
+          </p>
+          <ul class="caso__pontos">
+            <li>Implementamos bibliotecas de análise de imagem para apontar lesões suspeitas</li>
+            <li>Avaliação automática da qualidade das fotos clínicas (BRISQUE/NIQE) antes da análise</li>
+            <li>Modelamos o banco de dados de pacientes, anamneses e registros de lesões</li>
+            <li>Criamos o fluxo guiado, passo a passo, que conduz o atendimento com o usuário</li>
+          </ul>
+          <ul class="tags">
+            <li>Python</li><li>IA</li><li>Visão computacional</li><li>Banco de dados</li><li>GCS</li>
+          </ul>
+          <div class="caso__links">
+            <a href="https://www.dermalert.ai/land/dist/" target="_blank" rel="noopener">Ver o site <span aria-hidden="true">↗</span></a>
+            <a href="https://github.com/esmsena/imquality-BRISQUE" target="_blank" rel="noopener">Código da análise de imagem <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+      </article>
+
+      <!-- Projeto 3: Shelly -->
       <article class="caso revelar">
         <div class="caso__midia caso__midia--duas">
           <img src="img/projetos/shelly-esp32.jpg" alt="Protótipo montado em uma caixa de papelão: ESP32 na protoboard, módulo de relé, medidor PZEM-004T, display OLED e uma lâmpada acesa no topo" loading="lazy">
           <img src="img/projetos/shelly-diagrama.png" alt="Diagrama de blocos do protótipo com a ESP32 no centro, entradas, saídas, Wi-Fi/MQTT e o lado da rede elétrica" loading="lazy">
         </div>
         <div class="caso__texto">
-          <p class="caso__meta"><span>Sistemas embarcados</span><span>2026</span><span>Equipe de 3</span></p>
+          <p class="caso__meta"><span>IoT · Embarcados</span><span>2026</span><span>Equipe de 3</span></p>
           <h3>Relé inteligente com ESP32</h3>
           <p>
             Reprodução de um relé inteligente comercial (o Shelly Plus 1PM) com uma ESP32 programada em
@@ -111,65 +170,6 @@
           </ul>
           <div class="caso__links">
             <a href="https://wokwi.com/projects/479595792001097729" target="_blank" rel="noopener">Simulação no Wokwi <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Projeto 2: DermAlert -->
-      <article class="caso caso--invertido revelar">
-        <div class="caso__midia caso__midia--janela">
-          <div class="janela" aria-hidden="true"><span></span><span></span><span></span><b>dermalert.ai</b></div>
-          <img src="img/projetos/dermalert.png" alt="Página inicial do DermAlert: Triagem dermatológica inteligente, simples e segura" loading="lazy">
-        </div>
-        <div class="caso__texto">
-          <p class="caso__meta"><span>Saúde digital</span><span>Gerência de Configuração</span><span>Em grupo</span></p>
-          <h3>DermAlert</h3>
-          <p>
-            Plataforma de triagem dermatológica que ajuda a identificar possíveis casos de câncer de pele
-            a partir de fotos de pintas e manchas. Contribuí em grupo, na disciplina de Gerência de
-            Configuração de Software, em parceria com a pesquisa do projeto.
-          </p>
-          <ul class="caso__pontos">
-            <li>Implementamos bibliotecas de análise de imagem para apontar lesões suspeitas</li>
-            <li>Avaliação automática da qualidade das fotos clínicas (BRISQUE/NIQE) antes da análise</li>
-            <li>Modelamos o banco de dados de pacientes, anamneses e registros de lesões</li>
-            <li>Criamos o fluxo guiado, passo a passo, que conduz o atendimento com o usuário</li>
-          </ul>
-          <ul class="tags">
-            <li>Python</li><li>Visão computacional</li><li>Banco de dados</li><li>GCS</li><li>Saúde digital</li>
-          </ul>
-          <div class="caso__links">
-            <a href="https://www.dermalert.ai/land/dist/" target="_blank" rel="noopener">Ver o site <span aria-hidden="true">↗</span></a>
-            <a href="https://github.com/esmsena/imquality-BRISQUE" target="_blank" rel="noopener">Código da análise de imagem <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-      </article>
-
-      <!-- Projeto 3: Smart Study -->
-      <article class="caso revelar">
-        <div class="caso__midia caso__midia--janela">
-          <div class="janela" aria-hidden="true"><span></span><span></span><span></span><b>smart-study.app</b></div>
-          <img src="img/projetos/smart-study.png" alt="Tela Hoje do Smart Study: plano do dia com 3 matérias, 4h de estudo e 30 questões, divisão entre estudo e questões, gráfico da semana e contagem de dias até a prova" loading="lazy">
-        </div>
-        <div class="caso__texto">
-          <p class="caso__meta"><span>Web · Produto</span><span>2026</span><span>Em desenvolvimento</span></p>
-          <h3>Smart Study</h3>
-          <p>
-            Aplicativo de planejamento adaptativo de estudos. Ele responde todo dia à pergunta
-            <em>“o que eu estudo hoje, por quanto tempo e de que jeito?”</em>, considerando o tempo disponível
-            e o desempenho anterior, e recalcula o cronograma quando uma tarefa fica para trás.
-          </p>
-          <ul class="caso__pontos">
-            <li>Baseado em repetição espaçada, recuperação ativa e prática intercalada</li>
-            <li>Estima quanto cada conteúdo exige e quanto dele cabe no dia</li>
-            <li>Visão da semana, desempenho, histórico e contagem regressiva até a prova</li>
-            <li>Pensado para concurseiros, universitários e quem precisa conciliar várias matérias</li>
-          </ul>
-          <ul class="tags">
-            <li>TypeScript</li><li>PostgreSQL</li><li>CSS</li><li>Vercel</li>
-          </ul>
-          <div class="caso__links">
-            <a href="https://conograma-espa-ado-tau.vercel.app" target="_blank" rel="noopener">Abrir o app <span aria-hidden="true">↗</span></a>
           </div>
         </div>
       </article>
@@ -263,7 +263,7 @@
       <div class="sobre__grade">
         <div class="sobre__texto revelar">
           <p class="destaque">
-            Comecei pelo design e pela web, e fui descendo camadas até chegar no hardware.
+            Comecei pelo design e pela web e fui descendo camadas até o hardware. Hoje junto tudo isso para entregar software de ponta a ponta.
           </p>
           <p>
             Na UnB passei por requisitos, arquitetura, estruturas de dados, redes, desenvolvimento de jogos e
@@ -271,9 +271,9 @@
             projeto Gamifica ensinei lógica de programação e Unity para turmas da rede pública.
           </p>
           <p>
-            Nas equipes, costumo ficar com a parte que junta tudo: a documentação, os diagramas, a comunicação
-            e a interface que outra pessoa vai usar. Hoje me interessam principalmente sistemas embarcados e IoT,
-            aplicações web com propósito claro e tecnologia aplicada à saúde.
+            Uso IA como ferramenta de trabalho: escrevo prompts bem estruturados, desenvolvo com Claude Code, Copilot
+            e Cursor para acelerar a entrega e reviso o que eles produzem com testes. Nas equipes, costumo ficar com a parte
+            que junta tudo: a documentação, os diagramas, a comunicação e a interface que outra pessoa vai usar.
           </p>
         </div>
 
@@ -283,20 +283,28 @@
             <p>Python · C · C++ · C# · JavaScript · TypeScript · Java</p>
           </div>
           <div class="habilidade">
-            <h3>Embarcados</h3>
-            <p>ESP32 · Raspberry Pi · ESP-IDF · FreeRTOS · MQTT · UART/Modbus · I²C · Linux</p>
+            <h3>Full stack</h3>
+            <p>Next.js · React · Node.js · Express · Prisma · REST · HTML · CSS</p>
           </div>
           <div class="habilidade">
-            <h3>Web</h3>
-            <p>React · Node.js · Express · HTML · CSS</p>
+            <h3>IA</h3>
+            <p>Engenharia de prompt · Claude Code · GitHub Copilot · Cursor · ChatGPT · Visão computacional · PLN</p>
           </div>
           <div class="habilidade">
             <h3>Dados e BI</h3>
             <p>SQL · MySQL · PostgreSQL · Power BI · Qlik Sense · Excel</p>
           </div>
           <div class="habilidade">
+            <h3>Infraestrutura</h3>
+            <p>Linux · CI/CD com GitHub Actions · Docker (noções) · Deploy na Vercel · Redes (roteamento, multicast) · Suporte de TI</p>
+          </div>
+          <div class="habilidade">
+            <h3>Embarcados</h3>
+            <p>ESP32 · Raspberry Pi · FreeRTOS · MQTT · UART/Modbus · I²C</p>
+          </div>
+          <div class="habilidade">
             <h3>Ferramentas</h3>
-            <p>Git · GitHub · GitLab · Figma · Pytest · Selenium · Unity</p>
+            <p>Git · GitHub · GitLab · Vitest · Playwright · Pytest · Selenium · Figma · Unity</p>
           </div>
           <div class="habilidade">
             <h3>Idiomas</h3>
@@ -362,7 +370,7 @@
       <div class="container">
         <p class="rotulo">05 — Contato</p>
         <h2>Vamos <em>conversar?</em></h2>
-        <p class="contato__texto">Estou aberta a estágios, projetos e pesquisas, principalmente em sistemas embarcados, web, dados e saúde digital.</p>
+        <p class="contato__texto">Estou aberta a estágios e vagas em desenvolvimento full stack, IA aplicada, dados e infraestrutura.</p>
         <a class="contato__email" href="mailto:esthersena.esm@gmail.com">esthersena.esm@gmail.com <span aria-hidden="true">↗</span></a>
         <ul class="sociais">
           <li>
